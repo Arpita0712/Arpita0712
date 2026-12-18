@@ -2,9 +2,11 @@
 
 **DevOps Engineer · CI/CD · Kubernetes · GitOps · Infrastructure as Code · DevSecOps**
 
-💼 Open to DevOps roles
+I'm a Cloud & DevOps Engineer focused on building and automating infrastructure on AWS.
 
-I build delivery pipelines that take code from a commit to a running Kubernetes cluster, with security scanning built into every step.
+My work focuses on containerization, Kubernetes, Infrastructure as Code, CI/CD, GitOps, monitoring, and DevSecOps using technologies such as AWS, Docker, Terraform, Jenkins, GitHub Actions, and Prometheus
+
+💼 Open to DevOps roles
 
 ---
 
