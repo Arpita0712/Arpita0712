@@ -1,10 +1,9 @@
 # Hi, I'm Arpita Agrawal 👋
 
-**DevOps Engineer · CI/CD · Kubernetes · GitOps · Infrastructure as Code · DevSecOps**
 
 I'm a Cloud & DevOps Engineer focused on building and automating infrastructure on AWS.
 
-My work focuses on containerization, Kubernetes, Infrastructure as Code, CI/CD, GitOps, monitoring, and DevSecOps using technologies such as AWS, Docker, Terraform, Jenkins, GitHub Actions, and Prometheus
+My work focuses on **containerization, Kubernetes, Infrastructure as Code, CI/CD, GitOps, monitoring**, and **DevSecOps** using technologies such as **AWS, Docker, Terraform, Jenkins, GitHub Actions**, and **Prometheus**
 
 💼 Open to DevOps roles
 
